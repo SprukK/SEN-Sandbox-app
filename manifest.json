@@ -1,0 +1,26 @@
+{
+  "name": "SEN Sandbox",
+  "short_name": "SEN Sandbox",
+  "description": "Try-out copy of the SEN Ballistics Calculator — new features before they go to the app. Its data is separate from the app.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#121417",
+  "theme_color": "#121417",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "/sen-sandbox-sprukk/"
+}
